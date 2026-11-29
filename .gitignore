@@ -1,0 +1,6 @@
+
+# Local tool and editor folders (never committed)
+.DS_Store
+.impeccable/
+.claude/worktrees/
+tests/harness/vendor/
